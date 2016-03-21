@@ -6,3 +6,6 @@
 **Jenn**:
 * BWA mem of contamination dataset against NC_000962.2 and NC_000962.3 (bwa mem, samtools view, samtools sort, samtools index), BWA 0.7.12-r1039, samtools 1.3
 * Pilon (v.1.15) to correct BWA mapping for both NC_000962.2 and NC_000962.3, generate .fasta and .vcf for each
+
+**Phelim**
+* Downloaded and run CORTEX on lab contam samples
