@@ -1,3 +1,3 @@
-Welcome to the eval_wgs_for_public_health wiki!
+An open lab notebook for the TB WGS pipeline evaluation hackathon
 
 * [[About the datasets|Datasets]]
