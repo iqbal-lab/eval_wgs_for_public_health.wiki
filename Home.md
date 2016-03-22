@@ -12,8 +12,8 @@ An open lab notebook for the TB WGS pipeline evaluation hackathon, 21-24 March, 
 * [[Task 4: Clusters|Cluster_Task]]
 
 # Daily Logs
-* [[Monday, 21 March|Day One]]
-* [[Tuesday, 22 March|Day Two]]
+* [[Monday, 21 March|Day 1 Notes]]
+* [[Tuesday, 22 March|Day 2 Notes]]
 
 # Conclusions
 
