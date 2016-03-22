@@ -1,4 +1,4 @@
-An open lab notebook for the TB WGS pipeline evaluation hackathon, March 21-24, Oxford. Funding provided by Genome British Columbia, Genomics England, and the Modernising Medical Microbiology Consortium.
+An open lab notebook for the TB WGS pipeline evaluation hackathon, 21-24 March, Oxford. Funding provided by Genome British Columbia, Genomics England, and the Modernising Medical Microbiology Consortium.
 
 # Background
 
@@ -10,6 +10,10 @@ An open lab notebook for the TB WGS pipeline evaluation hackathon, March 21-24, 
 * [[Task 2: Contamination|Contamination_Task]]
 * [[Task 3: Spike|Spike_Task]]
 * [[Task 4: Clusters|Cluster_Task]]
+
+# Daily Logs
+* [[Monday, 21 March|Day One]]
+* [[Tuesday, 22 March|Day Two]]
 
 # Conclusions
 
