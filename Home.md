@@ -3,6 +3,9 @@ An open lab notebook for the TB WGS pipeline evaluation hackathon, 21-24 March, 
 # Background
 
 # Goals
+* Evaluate Oxford COMPASS pipeline and others (Cortex, Platypus, Nullarbor) for PHE/Genomes Canada use
+* Set up reusable tests for future versions and updates of pipelines
+* Use these tests to evaluate any pipeline mods
 
 # Tasks & Results
 * [[About the datasets|Datasets]]
