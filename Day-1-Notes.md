@@ -9,3 +9,6 @@
 
 **Phelim**
 * Downloaded and run CORTEX on lab contam samples
+
+**Damion**
+* Downloaded F11 reference and 3 read sets and ran nullarbor on them on SALK, report shows 3 isolates > 700 SNPs from reference.  Downloaded lab_contamination set, nullarbor running on that.
