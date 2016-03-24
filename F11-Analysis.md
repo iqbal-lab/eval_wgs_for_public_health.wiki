@@ -15,24 +15,30 @@ Details of comparison of methods can be found [here](results/F11/compare-F11-38_
 
 Summary of methods:
 
-## CORTEX
-                 FN                  FP                  TN           TP 
-                359                  85                  38           653
-                 
-                
 
-## Nullabor
+	[1] "CORTEX"
 
-                 FN                  FP                 TN            TP
-                259                  91                 32             754
-                 
-                
-## PHE 
-                 FN                  FP                  TN         TP
-                226                  41                  82         787
-                  
-## Compass
-                 FN                  FP                  TN          TP
-                312                  28                  95          701
+	 FN  FP  TN  TP 
+	135  90 173 669 
+
+	[1] "nullarbor"
+
+	 FN  FP  TN  TP 
+	 96 137 126 708 
+
+	[1] "PHE"
+
+	 FN  FP  TN  TP 
+	 99 124 139 705 
+
+	[1] "COMPASS"
+
+	 FN  FP  TN  TP 
+	104  29 234 700 
+
+	[1] "PILON"
+
+	 FN  FP  TN  TP 
+	 98 226  38 705 
                 
 
