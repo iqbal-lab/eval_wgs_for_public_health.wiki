@@ -42,3 +42,5 @@ Summary of methods:
 	 98 226  38 705 
                 
 
+*out standing issues*
+the results of this script aren't consistent with those of mapping flanks+alleles to the truth assembly (only tested for Cortex so far as far as Zam knows) - we need to get to the bottom of that. I don't believe vcfallelicprimitives works completely.
