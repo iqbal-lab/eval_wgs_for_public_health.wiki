@@ -17,6 +17,7 @@ An open lab notebook for the TB WGS pipeline evaluation hackathon, 21-24 March, 
 # Daily Logs
 * [[Monday, 21 March|Day 1 Notes]]
 * [[Tuesday, 22 March|Day 2 Notes]]
+* [[Wednesday, Thursday 23-24 March|Day 3-4 Notes]]
 
 # Conclusions
 
