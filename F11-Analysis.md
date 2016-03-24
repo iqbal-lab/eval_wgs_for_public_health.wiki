@@ -101,7 +101,7 @@ Alternative analysis has been done for CORTEX by Zam:
 
 This measure finds TP=764 for CORTEX. 
 
-TODO - run this analysis. 
+TODO - run this analysis for other methods following outline [here](https://github.com/iqbal-lab/eval_wgs_for_public_health/tree/master/scripts/f11/map_alleles_to_truth).
 
 
 
