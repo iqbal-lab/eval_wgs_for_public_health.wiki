@@ -105,3 +105,5 @@ TODO - run this analysis for other methods following outline [here](https://gith
 
 
 
+Zam happy to analyse all callsets this way. Is it obvious for Mr where to find right ones ? 
+Not sure it makes sense to use Oxford mask for f11 btw
