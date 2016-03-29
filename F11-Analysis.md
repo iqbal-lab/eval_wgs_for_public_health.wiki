@@ -1,5 +1,7 @@
 # F11. 
 
+** Added by Zam: currently I'm a bit confused about the results of this as they are not internally consistent. Failed to write new scripts over the weekend, getting them done now. **
+
 We compared the results of 5 pipelines (CORTEX, nullarbor (bwa-mem + freebayes), COMPASS (stampy + samtools), PHE (?), PILON)  vs. the ["truth set"](https://github.com/iqbal-lab/eval_wgs_for_public_health/blob/master/sarah_curated_vcfallelicprimitives_repmasked.vcf) with [repetitive regions masked ](https://github.com/iqbal-lab/eval_wgs_for_public_health/blob/master/masks/NC_018143.2.regregions.txt). 
 
 The analysis script can be found [here](https://github.com/iqbal-lab/eval_wgs_for_public_health/blob/master/results/F11/F11.ipynb). 
